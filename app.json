@@ -1,0 +1,33 @@
+{
+  "id": "tandoor-recipes",
+  "recipe": "tandoor-recipes-v1",
+  "version": "2.7.8.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-tandoor-recipes#readme",
+  "official": "https://tandoor.dev/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Tandoor Recipes",
+      "auth": "Tandoor Recipes contributors",
+      "descript": "Organise recipes, create meal plans and build shopping lists from your NAS.",
+      "important": "Open port 19200 on a trusted network and create the administrator on first launch.",
+      "release_note": "Initial TOS package for Tandoor Recipes 2.7.8."
+    },
+    "zh-cn": {
+      "name": "Tandoor Recipes",
+      "auth": "Tandoor Recipes 贡献者",
+      "descript": "在 NAS 上整理食谱、规划用餐和生成购物清单。",
+      "important": "请在可信网络使用 19200 端口，首次打开后创建管理员。",
+      "release_note": "首次发布 Tandoor Recipes 2.7.8 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Tandoor Recipes",
+      "auth": "Tandoor Recipes 貢獻者",
+      "descript": "在 NAS 上整理食譜、規劃用餐和建立購物清單。",
+      "important": "請於可信網絡使用 19200 連接埠，首次開啟後建立管理員。",
+      "release_note": "首次發佈 Tandoor Recipes 2.7.8 的 TOS 安裝套件。"
+    }
+  }
+}
